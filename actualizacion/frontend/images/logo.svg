@@ -1,0 +1,35 @@
+<svg width="680" height="160" viewBox="0 0 680 160" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#1e3a8a"/>
+      <stop offset="100%" style="stop-color:#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="textgrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#60a5fa"/>
+      <stop offset="100%" style="stop-color:#93c5fd"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="680" height="160" fill="#0d1b3e" rx="12"/>
+
+  <rect x="220" y="30" width="70" height="70" rx="14" fill="url(#grad)"/>
+
+  <circle cx="240" cy="50" r="4" fill="#93c5fd"/>
+  <circle cx="270" cy="50" r="4" fill="#93c5fd"/>
+  <circle cx="255" cy="65" r="5" fill="#fff" opacity="0.9"/>
+  <circle cx="240" cy="82" r="4" fill="#93c5fd"/>
+  <circle cx="270" cy="82" r="4" fill="#93c5fd"/>
+  <line x1="240" y1="50" x2="270" y2="50" stroke="#bfdbfe" stroke-width="1.5"/>
+  <line x1="240" y1="50" x2="240" y2="82" stroke="#bfdbfe" stroke-width="1.5"/>
+  <line x1="270" y1="50" x2="270" y2="82" stroke="#bfdbfe" stroke-width="1.5"/>
+  <line x1="240" y1="82" x2="270" y2="82" stroke="#bfdbfe" stroke-width="1.5"/>
+  <line x1="255" y1="50" x2="255" y2="60" stroke="#bfdbfe" stroke-width="1.5"/>
+  <line x1="255" y1="70" x2="255" y2="82" stroke="#bfdbfe" stroke-width="1.5"/>
+
+  <text x="305" y="72" font-family="'Segoe UI', sans-serif" font-size="34" font-weight="700" fill="url(#textgrad)" letter-spacing="2">TECNO</text>
+  <text x="305" y="108" font-family="'Segoe UI', sans-serif" font-size="34" font-weight="300" fill="#ffffff" letter-spacing="2" opacity="0.9">SOLUCIONES</text>
+
+  <rect x="305" y="116" width="220" height="2" rx="1" fill="url(#grad)"/>
+
+  <text x="305" y="138" font-family="'Segoe UI', sans-serif" font-size="12" fill="#60a5fa" letter-spacing="3" opacity="0.8">S I S T E M A S &amp; T E C N O L O G Í A</text>
+</svg>

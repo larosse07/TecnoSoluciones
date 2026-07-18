@@ -1,0 +1,16 @@
+# 1. SEGURIDAD: Evitar que los usuarios vean el listado de archivos de las carpetas
+Options -Indexes
+
+# 2. SEGURIDAD: Bloquear el acceso directo a los archivos de configuración
+<FilesMatch "^(database\.php|config\.php)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# 3. Evitar que se lea este mismo archivo .htaccess
+<Files ~ "^\.ht">
+    Require all denied
+</Files>
+
+# 4. Forzar el uso de la codificación correcta
+AddDefaultCharset UTF-8
